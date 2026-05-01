@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #0d1117;
+  color: #e7edf4;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+nav {
+  background: #161b22;
+  border-right: 1px solid #30363d;
+  padding: 24px;
+}
+
+nav h1 {
+  margin: 0 0 24px;
+  font-size: 1.4rem;
+}
+
+nav a {
+  display: block;
+  color: #8b949e;
+  text-decoration: none;
+  margin-bottom: 14px;
+}
+
+nav a.active,
+nav a:hover {
+  color: #58a6ff;
+}
+
+.content {
+  padding: 32px;
+}
+
+.card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+button {
+  background: #238636;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2ea043;
+}
+
+textarea,
+input,
+select {
+  width: 100%;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #c9d1d9;
+  border-radius: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
